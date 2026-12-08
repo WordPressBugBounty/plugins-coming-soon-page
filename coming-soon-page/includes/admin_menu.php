@@ -2203,17 +2203,17 @@ class coming_soon_admin_menu {
 				'title'			=>	'WordPress Gallery plugin',
 				'description'	=>	'Gallery plugin is an useful tool that will help you to create Galleries and Albums. Try our nice Gallery views and awesome animations.'
 			),
-			'Pricing Table' => array(
-				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/Pricing-table.png',
-				'site_url'		=>	'https://wpdevart.com/wordpress-pricing-table-plugin/',
-				'title'			=>	'WordPress Pricing Table',
-				'description'	=>	'WordPress Pricing Table plugin is a nice tool for creating beautiful pricing tables. Use WpDevArt pricing table themes and create tables just in a few minutes.'
+			'deposits-payment-plans' => array(
+				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/deposits-payment-plans.png',
+				'site_url'		=>	'https://wpdevart.com/woocommerce-deposits-payment-plans-plugin/',
+				'title'			=>	'WooCommerce Deposits & Payment Plans',
+				'description'	=>	'Offer deposits, installments, and flexible partial payments. It also takes care of schedules, payment links, and more.'
 			),
-			'countdown-extended' => array(
-				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/icon-128x128.png',
-				'site_url'		=>	'https://wpdevart.com/wordpress-countdown-extended-version/',
-				'title'			=>	'WordPress Countdown Extended',
-				'description'	=>	'Countdown extended is an fresh and extended version of countdown timer. You can easily create and add countdown timers to your website.'
+			'estimated-delivery-date' => array(
+				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/estimated-delivery-date.png',
+				'site_url'		=>	'https://wpdevart.com/woocommerce-estimated-delivery-date-plugin/',
+				'title'			=>	'WooCommerce Estimated Delivery Date',
+				'description'	=>	'This is a powerful tool for adding and managing estimated delivery dates for your products.'
 			),
 			'chart' => array(
 				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/chart-featured.png',
@@ -2275,11 +2275,17 @@ class coming_soon_admin_menu {
 				'title'			=>	'WooCommerce Wishlist & Quick View',
 				'description'	=>	'This plugin is a great tool for any store. Its functionality allows site visitors to preview products in a quick view pop-up window and add them to their wishlist.'
 			),
-			'duplicate_page' => array(
-				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/featured-duplicate.png',
-				'site_url'		=>	'https://wpdevart.com/wordpress-duplicate-page-plugin-easily-clone-posts-and-pages/',
-				'title'			=>	'WordPress Duplicate page',
-				'description'	=>	'Duplicate Page or Post is a great tool that allows duplicating pages and posts. Now you can do it with one click.'
+			'pre-order' => array(
+				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/pre-order.png',
+				'site_url'		=>	'https://wpdevart.com/woocommerce-pre-order-plugin-with-deposits/',
+				'title'			=>	'WooCommerce Pre-order',
+				'description'	=>	'This plugin allows you to turn any product into a pre-order item with a release date and countdown.'
+			),
+			'request-quote' => array(
+				'image_url'		=>	$this->plugin_url . 'images/featured_plugins/request-quote.png',
+				'site_url'		=>	'https://wpdevart.com/woocommerce-request-a-quote-plugin/',
+				'title'			=>	'WooCommerce Request a Quote',
+				'description'	=>	'This plugin is very useful if you need to collect quote requests, offer custom deals, and much more.'
 			)
         );
         $html = '';
