@@ -5,7 +5,7 @@
  * Plugin URI: https://wpdevart.com/wordpress-coming-soon-plugin/
  * Author URI: https://wpdevart.com
  * Description: Coming soon and Maintenance mode plugin is awesome tool to show your users that you are working on your website to make it better. Our coming soon plugin is the best way to create better coming soon page.  
- * Version: 3.9.0
+ * Version: 3.9.1
  * Author: wpdevart
  * License: GPLv3 http://www.gnu.org/licenses/gpl-3.0.html
  */
@@ -75,12 +75,20 @@ class coming_soon_main {
 
 	public function registr_requeried_scripts() {
 		//Registration of plugin necessary scripts and styles 
-		wp_register_script('coming-soon-script', $this->coming_soon_plugin_url . 'includes/javascript/front_end_js.js');
-		wp_register_script('angularejs', $this->coming_soon_plugin_url . 'includes/javascript/angular.min.js');
-		wp_register_script('coming-soon-script-admin', $this->coming_soon_plugin_url . 'includes/javascript/admin_coming_soon.js');
-		wp_register_style('jquery-ui-style', $this->coming_soon_plugin_url . 'includes/style/jquery-ui-style.css');
-		wp_register_style('coming-soon-admin-style', $this->coming_soon_plugin_url . 'includes/style/admin-style.css');
-		wp_register_style('coming-soon-style', $this->coming_soon_plugin_url . 'includes/style/style.css');
+		wp_register_script('coming-soon-script', $this->coming_soon_plugin_url . 'includes/javascript/front_end_js.js', array(), $this->asset_version('includes/javascript/front_end_js.js'));
+		wp_register_script('angularejs', $this->coming_soon_plugin_url . 'includes/javascript/angular.min.js', array(), $this->asset_version('includes/javascript/angular.min.js'));
+		wp_register_script('coming-soon-script-admin', $this->coming_soon_plugin_url . 'includes/javascript/admin_coming_soon.js', array(), $this->asset_version('includes/javascript/admin_coming_soon.js'));
+		wp_register_style('jquery-ui-style', $this->coming_soon_plugin_url . 'includes/style/jquery-ui-style.css', array(), $this->asset_version('includes/style/jquery-ui-style.css'));
+		wp_register_style('coming-soon-admin-style', $this->coming_soon_plugin_url . 'includes/style/admin-style.css', array(), $this->asset_version('includes/style/admin-style.css'));
+		wp_register_style('coming-soon-style', $this->coming_soon_plugin_url . 'includes/style/style.css', array(), $this->asset_version('includes/style/style.css'));
+	}
+
+	/*############  Asset version function  ################*/
+
+	// Uses the file's last-modified time as its version, so browsers load the new file whenever it changes
+	private function asset_version($relative_path) {
+		$file = $this->coming_soon_plugin_path . $relative_path;
+		return file_exists($file) ? filemtime($file) : false;
 	}
 
 	/*############  Call base filters  ################*/

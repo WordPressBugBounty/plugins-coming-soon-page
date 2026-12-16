@@ -3,8 +3,8 @@ Contributors: wpdevart
 Donate link: https://wpdevart.com/wordpress-coming-soon-plugin/
 Tags: coming soon, wordpress coming soon, maintenance, maintenance mode, under construction
 Requires at least: 3.4.0
-Tested up to: 7.1
-Stable tag: 3.9.0
+Tested up to: 7.2
+Stable tag: 3.9.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -883,6 +883,10 @@ No dear users, you need to pay only once for pro version.
 = 3.9.0 ==
 
 * Some minor changes have been made.
+
+= 3.9.1 ==
+
+* Fixed the alignment of the "?" help icons in the admin panel.
 
 ==Step by step guide==
 
